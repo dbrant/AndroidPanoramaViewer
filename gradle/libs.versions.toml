@@ -1,7 +1,7 @@
 [versions]
 activity-ktx = "1.13.0"
 espresso-core = "3.7.0"
-fragment-ktx = "1.9.1"
+fragment-ktx = "1.9.2"
 gradle = "9.4.1"
 gradle-toolchains-foojay-resolver-convention = "1.0.0"
 junit = "4.13.2"
